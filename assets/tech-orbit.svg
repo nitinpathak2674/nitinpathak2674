@@ -1,0 +1,65 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071426"/>
+      <stop offset="100%" stop-color="#020611"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00eaff"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="360" rx="22" fill="url(#bg)"/>
+
+  <g stroke="#087bba" stroke-opacity=".2" fill="none">
+    <path d="M0 60H800 M0 120H800 M0 180H800 M0 240H800 M0 300H800"/>
+    <path d="M100 0V360 M200 0V360 M300 0V360 M400 0V360 M500 0V360 M600 0V360 M700 0V360"/>
+  </g>
+
+  <g fill="none" stroke="url(#neon)" stroke-width="2" opacity=".7">
+    <ellipse cx="400" cy="180" rx="290" ry="105" transform="rotate(-18 400 180)"/>
+    <ellipse cx="400" cy="180" rx="235" ry="75" transform="rotate(28 400 180)"/>
+    <ellipse cx="400" cy="180" rx="170" ry="130"/>
+  </g>
+
+  <g filter="url(#glow)">
+    <circle cx="400" cy="180" r="65" fill="#061b35" stroke="#00d9ff" stroke-width="2"/>
+    <circle cx="400" cy="180" r="52" fill="none" stroke="#00d9ff" stroke-opacity=".5"/>
+    <text x="400" y="176" fill="#ffffff" font-size="22" font-family="Arial" font-weight="bold" text-anchor="middle">NITIN</text>
+    <text x="400" y="200" fill="#00d9ff" font-size="14" font-family="Arial" letter-spacing="4" text-anchor="middle">DEV</text>
+  </g>
+
+  <g font-family="Arial" font-size="15" font-weight="bold" fill="#00eaff" filter="url(#glow)">
+    <g>
+      <circle cx="110" cy="110" r="27" fill="#071b32" stroke="#00d9ff"/>
+      <text x="110" y="115" text-anchor="middle">JS</text>
+    </g>
+    <g>
+      <circle cx="660" cy="105" r="27" fill="#071b32" stroke="#00d9ff"/>
+      <text x="660" y="110" text-anchor="middle">RE</text>
+    </g>
+    <g>
+      <circle cx="170" cy="275" r="27" fill="#071b32" stroke="#00d9ff"/>
+      <text x="170" y="280" text-anchor="middle">DB</text>
+    </g>
+    <g>
+      <circle cx="625" cy="270" r="27" fill="#071b32" stroke="#00d9ff"/>
+      <text x="625" y="275" text-anchor="middle">API</text>
+    </g>
+  </g>
+
+  <circle cx="400" cy="180" r="145" fill="none" stroke="#00d9ff" stroke-width="2" stroke-dasharray="5 15">
+    <animateTransform attributeName="transform" type="rotate" from="0 400 180" to="360 400 180" dur="18s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="400" y="335" text-anchor="middle" fill="#6bbcff" font-family="Arial" font-size="12" letter-spacing="4">FULL STACK DEVELOPER • MERN ECOSYSTEM</text>
+</svg>
