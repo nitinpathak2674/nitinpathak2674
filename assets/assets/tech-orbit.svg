@@ -1,0 +1,40 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
+  <defs>
+    <radialGradient id="bg">
+      <stop offset="0%" stop-color="#102d46"/>
+      <stop offset="100%" stop-color="#050816"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="600" height="340" rx="18" fill="url(#bg)"/>
+
+  <g transform="translate(300 155)" fill="none" stroke="#00d4ff">
+    <ellipse rx="180" ry="65" stroke-width="2" opacity=".7"/>
+    <ellipse rx="125" ry="110" stroke-width="1.5" transform="rotate(45)" opacity=".5"/>
+    <ellipse rx="125" ry="110" stroke-width="1.5" transform="rotate(-45)" opacity=".5"/>
+  </g>
+
+  <circle cx="300" cy="155" r="48" fill="#06253c" stroke="#00d4ff" stroke-width="2" filter="url(#glow)"/>
+  <text x="300" y="151" text-anchor="middle" fill="#00d4ff" font-size="15" font-family="monospace" font-weight="bold">NITIN</text>
+  <text x="300" y="170" text-anchor="middle" fill="white" font-size="10" font-family="monospace">DEV</text>
+
+  <g transform="translate(300 155)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
+      <circle cx="180" cy="0" r="19" fill="#061c30" stroke="#00d4ff" stroke-width="2"/>
+      <text x="180" y="5" text-anchor="middle" fill="#00d4ff" font-size="12" font-family="monospace">JS</text>
+      <circle cx="-180" cy="0" r="19" fill="#061c30" stroke="#00d4ff" stroke-width="2"/>
+      <text x="-180" y="5" text-anchor="middle" fill="#00d4ff" font-size="12" font-family="monospace">DB</text>
+    </g>
+  </g>
+
+  <text x="300" y="310" text-anchor="middle" fill="white" font-size="15" font-family="monospace" letter-spacing="4">TECH ECOSYSTEM</text>
+</svg>
