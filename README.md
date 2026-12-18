@@ -1,16 +1,144 @@
-## Hi there 👋
 
-<!--
-**nitinpathak2674/nitinpathak2674** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="assets/neon-header.svg" width="100%"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Full+Stack+MERN+Developer;Building+Modern+Web+Applications;Exploring+AI+%26+Generative+AI;Turning+Ideas+Into+Reality"/>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+```javascript
+const nitin = {
+    name: "Nitin Pathak",
+    education: "BCA Graduate (2025)",
+    role: "Full Stack Developer",
+    specialization: "MERN Stack",
+    interests: ["Web Development", "AI", "Generative AI"],
+    openTo: ["Full-Time Jobs", "Internships", "Collaborations"]
+};
+```
+
+- 💻 Full Stack Developer specializing in MERN.
+- 🚀 Building responsive web applications and REST APIs.
+- 🤖 Exploring AI-powered applications and Gemini integration.
+- 🌱 Always learning and improving my skills.
+
+<div align="center">
+
+<img src="assets/developer-radar.svg" width="75%"/>
+
+</div>
+
+---
+
+## ⚡ Tech Stack
+
+<div align="center">
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind&theme=dark"/>
+
+**Backend & Database**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,python,fastapi&theme=dark"/>
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&theme=dark"/>
+
+<img src="assets/tech-orbit.svg" width="80%"/>
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 AI Interview Platform
+
+AI-powered interview preparation platform with interview creation, authentication and AI-generated questions.
+
+- React.js frontend
+- Node.js & Express backend
+- MongoDB database
+- Gemini AI integration
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/nitinpathak2674/AI-Interview-Platform)
+
+</div>
+
+### 🏨 Room Reserve
+
+Full-stack room booking application with authentication and date-based booking conflict prevention.
+
+- React.js frontend
+- Node.js & Express.js
+- MySQL database
+- JWT authentication and bcrypt password hashing
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/nitinpathak2674/Room-Project)
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-00D4FF?style=for-the-badge&logo=vercel)](https://room-project-sigma.vercel.app/)
+
+</div>
+
+### 🤖 Portfolio AI
+
+Personal portfolio featuring an AI-powered chatbot.
+
+- Python & FastAPI
+- Gemini AI integration
+- MongoDB
+
+<div align="center">
+
+[![Live Portfolio](https://img.shields.io/badge/Live-Portfolio-00D4FF?style=for-the-badge&logo=vercel)](https://portfolio-ai-roan.vercel.app/)
+
+</div>
+
+<div align="center">
+
+<img src="assets/skill-reactor.svg" width="80%"/>
+
+</div>
+
+---
+
+## 📊 Most Used Languages
+
+<div align="center">
+
+<img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitinpathak2674&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4FF"/>
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/nitinpathak2674)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/nitin2674/)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-00D4FF?style=for-the-badge&logo=vercel)](https://portfolio-ai-roan.vercel.app/)
+
+</div>
+
+---
+
+<div align="center">
+
+**💙 Building, Learning & Growing Every Day.**
+
+</div>
