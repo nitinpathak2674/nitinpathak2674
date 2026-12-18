@@ -70,7 +70,12 @@ AI-powered interview preparation platform with interview creation, authenticatio
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/nitinpathak2674/AI-Interview-Platform)
+<a href="https://github.com/nitinpathak2674/AI-Interview-Platform">
+<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://ai-interview-platform-nine-sage.vercel.app/">
+<img src="https://img.shields.io/badge/Live_Project-00D4FF?style=for-the-badge&logo=vercel"/>
+</a>
 
 </div>
 
@@ -85,9 +90,12 @@ Full-stack room booking application with authentication and date-based booking c
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/nitinpathak2674/Room-Project)
-
-[![Live Demo](https://img.shields.io/badge/Live-Demo-00D4FF?style=for-the-badge&logo=vercel)](https://room-project-sigma.vercel.app/)
+<a href="https://github.com/nitinpathak2674/Room-Project">
+<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://room-project-sigma.vercel.app/">
+<img src="https://img.shields.io/badge/Live_Project-00D4FF?style=for-the-badge&logo=vercel"/>
+</a>
 
 </div>
 
@@ -101,7 +109,12 @@ Personal portfolio featuring an AI-powered chatbot.
 
 <div align="center">
 
-[![Live Portfolio](https://img.shields.io/badge/Live-Portfolio-00D4FF?style=for-the-badge&logo=vercel)](https://portfolio-ai-roan.vercel.app/)
+<a href="https://github.com/nitinpathak2674/Portfolio-AI">
+<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://portfolio-ai-roan.vercel.app/">
+<img src="https://img.shields.io/badge/Live_Project-00D4FF?style=for-the-badge&logo=vercel"/>
+</a>
 
 </div>
 
