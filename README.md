@@ -57,6 +57,7 @@ const nitin = {
 
 ---
 
+
 ## 🚀 Featured Projects
 
 ### 🤖 AI Interview Platform
@@ -71,10 +72,10 @@ AI-powered interview preparation platform with interview creation, authenticatio
 <div align="center">
 
 <a href="https://github.com/nitinpathak2674/AI-Interview-Platform">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://ai-interview-platform-nine-sage.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Project-00D4FF?style=for-the-badge&logo=vercel"/>
+<img src="https://img.shields.io/badge/Live_Project-00D4FF?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 </div>
@@ -91,10 +92,10 @@ Full-stack room booking application with authentication and date-based booking c
 <div align="center">
 
 <a href="https://github.com/nitinpathak2674/Room-Project">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://room-project-sigma.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Project-00D4FF?style=for-the-badge&logo=vercel"/>
+<img src="https://img.shields.io/badge/Live_Project-00D4FF?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 </div>
@@ -110,21 +111,13 @@ Personal portfolio featuring an AI-powered chatbot.
 <div align="center">
 
 <a href="https://github.com/nitinpathak2674/Portfolio-AI">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://portfolio-ai-roan.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Project-00D4FF?style=for-the-badge&logo=vercel"/>
+<img src="https://img.shields.io/badge/Live_Project-00D4FF?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 </div>
-
-<div align="center">
-
-<img src="assets/skill-reactor.svg" width="80%"/>
-
-</div>
-
----
 
 ## 📊 Most Used Languages
 
