@@ -1,0 +1,49 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
+  <defs>
+    <radialGradient id="bg">
+      <stop offset="0%" stop-color="#102d46"/>
+      <stop offset="100%" stop-color="#050816"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="core">
+      <stop offset="0%" stop-color="#0077ff"/>
+      <stop offset="100%" stop-color="#00e5ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="340" rx="18" fill="url(#bg)"/>
+
+  <g transform="translate(300 150)" fill="none" stroke="#00d4ff">
+    <circle r="95" stroke-width="2" opacity=".6"/>
+    <circle r="115" stroke-width="1" opacity=".3"/>
+    <circle r="72" stroke-width="2" stroke-dasharray="12 8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <ellipse rx="130" ry="48" stroke-width="2">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+
+  <circle cx="300" cy="150" r="52" fill="url(#core)" opacity=".9" filter="url(#glow)">
+    <animate attributeName="r" values="48;55;48" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="300" y="147" text-anchor="middle" fill="#050816" font-family="monospace" font-size="16" font-weight="bold">SKILL</text>
+  <text x="300" y="167" text-anchor="middle" fill="#050816" font-family="monospace" font-size="16" font-weight="bold">REACTOR</text>
+
+  <g fill="#00d4ff" filter="url(#glow)">
+    <circle cx="180" cy="150" r="5"/>
+    <circle cx="420" cy="150" r="5"/>
+    <circle cx="300" cy="35" r="4"/>
+    <circle cx="300" cy="265" r="4"/>
+  </g>
+
+  <text x="300" y="310" text-anchor="middle" fill="white" font-family="monospace" font-size="15" letter-spacing="4">POWERED BY TECHNOLOGY</text>
+</svg>
