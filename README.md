@@ -29,7 +29,7 @@ const nitin = {
 
 <div align="center">
 
-<img src="assets/developer-radar.svg" width="75%"/>
+<img src="assets/developer-radar.gif" width="75%"/>
 
 </div>
 
